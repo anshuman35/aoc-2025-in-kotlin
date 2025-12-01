@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.anshuman35.aoc2025inkotlin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
